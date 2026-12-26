@@ -3061,7 +3061,6 @@
         <ctl name="DMIC MUX7" value="DMIC3" />
         <ctl name="ADC MUX8" value="DMIC" />
         <ctl name="DMIC MUX8" value="DMIC0" />
-        <ctl name="SLIM_0_TX Format" value="S24_LE" />
     </path>
 
     <path name="camcorder-mic">
